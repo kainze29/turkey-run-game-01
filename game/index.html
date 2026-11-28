@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey's Great Escape</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Turkey's Great Escape game"></canvas>
+  <p id="hint">SPACE jump &middot; DOWN slide &middot; SHIFT dash &middot; H hide in hay &middot; P pause &middot; M mute</p>
+</main>
+<script type="module">
+import { Game } from './src/main.js';
+const game = new Game(document.getElementById('game'));
+game.run();
+</script>
+</body>
+</html>
